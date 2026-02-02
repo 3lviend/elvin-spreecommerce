@@ -55,6 +55,13 @@ bin/rails server
 
 Visit `http://localhost:3000`
 
+## Demo features
+1. Checkout order and completed transaction:
+https://www.loom.com/share/0268a8df20864ae3a57297f1018bc7a3
+
+2. Customize UI store front landing page:
+https://www.loom.com/share/d1d258dbd51c48ecb31acf7fbb7757d3
+
 ## Testing
 
 ```bash
