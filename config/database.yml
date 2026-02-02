@@ -1,0 +1,17 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_DB_THREADS") { 5 } %>
+  username: 
+  password: 
+
+development:
+  <<: *default
+  database: elvin_spreecommerce_development
+
+test:
+  <<: *default
+  database: elvin_spreecommerce_test
+
+production:
+  url: <%= ENV.fetch("DATABASE_URL") { "" } %>
